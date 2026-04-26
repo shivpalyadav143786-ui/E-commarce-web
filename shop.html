@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+            <div class="search">
+                <input type="text" placeholder="Search..." onkeyup="searchProduct(this.value)">
+            </div>
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li> <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                  <a href="#" onclick="loadPage('index.html')">Home</a>
+                    <a href="#" onclick="loadPage('shop.html')">Shop</a>
+                    <a href="#" onclick="loadPage('about.html')">About</a>
+                    <a href="#" onclick="loadPage('blog.html')">blog</a>
+                    <a href="#" onclick="loadPage('contact.html')">Contact</a>
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <!-- MAIN PAGE -->
+<div id="appContent">
+    <!-- TREND men -->
+    <div class="trend" id="boys">
+        <div class="head">
+            <h1>Trends <span>Men's wear</span></h1>
+        </div>
+
+        <div class="card">
+
+            <div class="crd">
+                <img src="https://plus.unsplash.com/premium_photo-1669688174622-0393f5c6baa2?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWVucyUyMGZhc2hpb258ZW58MHx8MHx8fDA%3D"
+                    data-name="Modern Fit Shirt" data-price="2599/-" data-para="Elevate your everyday look with this modern fit shirt crafted for a sharp and clean appearance. Designed with premium quality fabric, it offers a comfortable feel and a sleek silhouette. Perfect for office wear, casual outings, or evening events, this shirt adds a touch of confidence and style to your personality." alt="" onclick="shows(this)">
+                <h2>Modern Fit Shirt</h2>
+                <h2>Price : 2599/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/1470674023/photo/black-t-shirt-mockup-weathered-hanger-canvas-shoes-and-jeans-on-white-wood-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=Fq5UfQoSqPDxjZHk3Dc4znrmqC660V1ofhHNRdOvg0Y="
+                    data-name="Combo 2+1" data-price="3999" data-para="Upgrade your wardrobe with this value-packed combo offer designed for smart shoppers. Get multiple stylish pieces in one deal, crafted with comfortable fabric and modern designs. Perfect for daily wear or casual outings, this combo ensures variety, affordability, and a trendy look without compromising on quality and style."  alt="" onclick="shows(this)">
+                <h2>Combo 2+1</h2>
+                <h2>Price : 3999/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bWVucyUyMGZhc2hpb258ZW58MHx8MHx8fDA%3D"
+                    data-name="Slim Fit Casuals" data-price="999/-" data-para="Step into effortless style with these slim fit casuals designed for a modern and confident look. Tailored to enhance your body shape, they provide a perfect balance of comfort and trend. Ideal for everyday wear, hangouts, or relaxed outings, these casuals keep you looking sharp, comfortable, and fashion-ready at all times."  alt="" onclick="shows(this)">
+                <h2>Slim Fit Casuals</h2>
+                <h2>Price : 999/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/2207497986/photo/baggy-wide-leg-loose-jeans-isolated-on-white-front-view-single-object-cutout-stylish-trendy.webp?a=1&b=1&s=612x612&w=0&k=20&c=bV8PPIEHw6ZKin9WNIc2W8Ih6vnsMUR2irBodIBCp4U="
+                    data-name="Baggy jeans" data-price="899/-" data-para="Stay ahead in street fashion with these trendy baggy jeans designed for a relaxed and bold look. Made with durable denim fabric, they offer extra comfort and freedom of movement. Perfect for casual outings, travel, or daily wear, these jeans bring a cool, laid-back vibe to your style while keeping it effortlessly fashionable."  alt="" onclick="shows(this)">
+                <h2>Baggy jeans</h2>
+                <h2>Price : 899/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- TREND woman -->
+    <div class="trend" id="girl">
+        <div class="head">
+            <h1>Trends <span>Women's wear</span></h1>
+        </div>
+
+        <div class="card">
+
+            <div class="crd">
+                <img src="https://plus.unsplash.com/premium_photo-1689371952452-c88c72464115?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d29tZW5zJTIwZmFzaGlvbnxlbnwwfHwwfHx8MA%3D%3D"
+                    data-name="Slim Fit Jeans & Teshirt" data-price="1199/-" data-para="Refresh your everyday style with this slim fit jeans and t-shirt combo designed for a sleek and modern look. The comfortable fabric and perfect fit make it ideal for all-day wear. Whether you're heading out with friends or enjoying a casual day, this outfit keeps you stylish, confident, and effortlessly on-trend." alt="" onclick="shows(this)">
+                <h2>Slim Fit Jeans & Teshirt</h2>
+                <h2>Price : 1199/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1698942195036-6c72d1bad878?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHdvbWVucyUyMGZhc2hpb24lMjBzYWRpJTIwd2l0aCUyMHdoaXRlJTIwYmd8ZW58MHx8MHx8fDA%3D"
+                    data-name="Elegant Black Dress** " data-price="2999/-" data-para="Make a stunning statement with this elegant black dress crafted for a classy and timeless look. Designed with attention to detail, it offers a flattering fit and luxurious feel. Perfect for parties, dinners, or special occasions, this dress enhances your confidence and adds a touch of sophistication to your overall style." alt="" onclick="shows(this)">
+                <h2>Elegant Black Dress** </h2>
+                <h2>Price : 2999/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1629936059226-86125b062310?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdvbWVucyUyMGZhc2hpb24lMjBzYWRpJTIwd2l0aCUyMHdoaXRlJTIwYmd8ZW58MHx8MHx8fDA%3D"
+                    data-name="hic White Kurti" data-price="1499/-" data-para="Embrace simple elegance with this chic white kurti designed for a graceful and refreshing look. Crafted from lightweight and breathable fabric, it ensures all-day comfort and ease. Perfect for casual outings, office wear, or festive moments, this kurti adds a touch of purity and style to your everyday wardrobe."  alt="" onclick="shows(this)">
+                <h2>Chic White Kurti</h2>
+                <h2>Price : 1499/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/1131408269/photo/lehenga-chunni.jpg?s=1024x1024&w=is&k=20&c=waKNuIrfW1DyPhMMzyUND_nJO-_07t-lHbF3rpubiDo="
+                    data-name="Traditional Wedding Lehenga" data-price="14999/-" data-para="Celebrate your special moments in style with this traditional wedding lehenga designed to reflect elegance and heritage. Crafted with intricate detailing and rich fabric, it offers a royal look and comfortable fit. Perfect for weddings and grand occasions, this lehenga enhances your beauty and makes you stand out with timeless grace."  alt="" onclick="shows(this)">
+                <h2>Traditional Wedding Lehenga</h2>
+                <h2>Price : 14999/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- trend boys-->
+    <div class="trend" id="men">
+        <div class="head">
+            <h1>Trends <span>Boys' wear</span></h1>
+        </div>
+
+        <div class="card">
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/942937458/photo/t-shirt-design-and-people-concept-close-up-of-young-man-in-blank-black-t-shirt-shirt-front-and.jpg?s=1024x1024&w=is&k=20&c=KSw-y8TS2VN_A44vdquqX8awYg56CSnw3xg4ttSSsew="
+                    data-name="Cotton Black T-Shirt" data-price="299/-"data-para="Keep your style simple and timeless with this cotton black t-shirt designed for everyday comfort. Made from soft and breathable fabric, it feels light on the skin and is perfect for all-day wear. Ideal for casual outings or layering, this t-shirt delivers a versatile and effortlessly cool look."  alt="" onclick="shows(this)">
+                <h2>Cotton Black T-Shirt</h2>
+                <h2>Price : 299/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/928230352/photo/female-checkered-shirt-isolated-on-white.jpg?s=612x612&w=0&k=20&c=cPILVvV0o1X_ftMgoTbv-zf0nnDiWEoN9L2fU2osCDY="
+                    data-name="Classic Checked Shirt" data-price="449/-" data-para="Add a timeless touch to your wardrobe with this classic checked shirt designed for a smart and casual look. Crafted with comfortable fabric and a relaxed fit, it is perfect for daily wear or outings. The stylish check pattern keeps your look versatile, making it easy to pair with jeans or trousers."  alt="" onclick="shows(this)">
+                <h2>Classic Checked Shirt</h2>
+                <h2>Price : 499/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1692107271822-50cc09b2bf73?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGluZGlhbiUyMHdlZGRpbmclMjBvdXRmaXQlMjBkaXNwbGF5fGVufDB8fDB8fHww"
+                    data-name="Traditional Kurta" data-price="2499/-" data-para="Experience traditional elegance with this stylish kurta designed to bring out a refined and cultural look. Made from high-quality fabric, it offers comfort along with a graceful fit. Perfect for festive occasions, family functions, or celebrations, this kurta adds charm and a classic touch to your ethnic wardrobe." alt="" onclick="shows(this)">
+                <h2>Traditional Kurta</h2>
+                <h2>Price : 2499/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/1162850119/photo/quilted-jacket-isolated.jpg?s=612x612&w=0&k=20&c=Bha8KKYC51tky7rkiLeo7irmCECPNZJSUJF0kQfowUM="
+                    data-name="Winter Black Jacket" data-price="899/-" data-para="Stay warm without compromising on style with this winter black jacket designed for a bold and modern look. Crafted with insulated fabric, it provides excellent warmth and comfort during cold days. Perfect for travel, outings, or daily wear, this jacket keeps you cozy while adding a sharp edge to your overall style."  alt="" onclick="shows(this)">
+                <h2>Winter Black Jacket</h2>
+                <h2>Price : 899/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- trend girls-->
+    <div class="trend" id="men">
+        <div class="head">
+            <h1>Trends <span>Girls' wear</span></h1>
+        </div>
+
+        <div class="card">
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1745313452052-0e4e341f326c?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGt1cnRpJTIwc2luZ2xlJTIwZGlzcGFseXxlbnwwfHwwfHx8MA%3D%3D"
+                    data-name="Cotton white kurti" data-price="599/-" data-para="Keep your style light and graceful with this cotton white kurti designed for everyday elegance. Made from soft and breathable fabric, it ensures comfort throughout the day. Perfect for casual wear, office, or small gatherings, this kurti offers a clean, fresh look that never goes out of style."  alt="" onclick="shows(this)">
+                <h2>Cotton white kurti</h2>
+                <h2>Price : 599/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/700870414/photo/portrait-of-a-teenage-girl.jpg?s=612x612&w=0&k=20&c=-cu68w5EvFs-QfskMim7wvAeVcSu5UNgsaM0XpwR92Q="
+                    data-name="T-shirt + Jeans" data-price="1899/-" data-para="Upgrade your casual wardrobe with this stylish t-shirt and jeans combo designed for a cool and effortless look. The comfortable fabric and perfect fit make it ideal for all-day wear. Whether you're heading out with friends or relaxing, this outfit keeps you looking trendy, confident, and ready for any casual moment." alt="" onclick="shows(this)">
+                <h2>T-shirt + Jeans</h2>
+                <h2>Price : 1899/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/519866878/photo/green-tshirt-hanging-on-an-orange-hanger.webp?a=1&b=1&s=612x612&w=0&k=20&c=WgDL8Kn2r3cIARYYw1rkm-pBw3zyz9XdYDKzb7yK2Dw="
+                    data-name="Summer T-shirt" data-price="99/-" data-para="Beat the heat in style with this lightweight summer t-shirt designed for maximum comfort. Made from breathable fabric, it keeps you cool and relaxed throughout the day. Perfect for daily wear, outdoor activities, or casual outings, this t-shirt offers a simple yet trendy look at an unbeatable price." alt="" onclick="shows(this)">
+                <h2>Summer T-shirt</h2>
+                <h2>Price : 99/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/1643701513/photo/happy-young-indian-girl-wears-blue-winter-jacket-knitted-hat-holding-coffee-mug-in-hand.jpg?s=612x612&w=0&k=20&c=G_dx-OHPO_DHX3hGYxfGBp5nfzJiKVb8yz3fChRxjjM="
+                    data-name="Winter Cloth Set" data-price="7999/-" data-para="Stay fully prepared for the cold season with this complete winter cloth set designed for warmth and style. Crafted with high-quality materials, it provides excellent insulation while keeping you comfortable. Perfect for travel, outdoor activities, or daily winter wear, this set ensures you look stylish and feel cozy in chilly weather."  alt="" onclick="shows(this)">
+                <h2>Winter Cloth Set</h2>
+                <h2>Price : 7999/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- trend child-->
+    <div class="trend" id="men">
+        <div class="head">
+            <h1>Trends <span>Childrens' wear</span></h1>
+        </div>
+
+        <div class="card">
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1717241424404-5331845a1107?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJveXMlMjBjbG90aHN8ZW58MHx8MHx8fDA%3D"
+                    data-name="Denim Shirt & Jeans Set" data-price="799/-" data-para="" alt="" onclick="shows(this)">
+                <h2>Denim Shirt & Jeans Set</h2>
+                <h2>Price : 799/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1604303768345-038b79a8c47a?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Ym95cyUyMGNsb3Roc3xlbnwwfHwwfHx8MA%3D%3D"
+                    data-name="Urban Denim Layered" data-price="449/-" data-para="Upgrade your look with this stylish denim shirt and jeans set designed for a bold and confident appearance. Made with durable and comfortable fabric, it offers a perfect fit for everyday wear. Ideal for casual outings or hangouts, this combo brings a cool, rugged vibe while keeping your style effortlessly trendy."  alt="" onclick="shows(this)">
+                <h2>Urban Denim Layered</h2>
+                <h2>Price : 449/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://media.istockphoto.com/id/2223786723/photo/full-length-photo-of-cheerful-girl-put-hand-on-waist-look-empty-space-shirt-on-waist-isolated.jpg?s=612x612&w=0&k=20&c=pCT-LKXyaBYEPyRYW_OYlpJSpNg2YL6FDl9kHqqvm5w="
+                    data-name="Shirt Waist Tie Outfit" data-price="1000" data-para="Step up your fashion game with this trendy shirt waist tie outfit designed for a chic and modern look. The stylish knot detail adds a unique touch, while the comfortable fabric ensures ease of wear. Perfect for outings, casual events, or day-to-day style, this outfit gives you a confident and fashionable appearance."  alt="" onclick="shows(this)">
+                <h2>Shirt Waist Tie Outfit</h2>
+                <h2>Price : 1000/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+            </div>
+
+            <div class="crd">
+                <img src="https://images.unsplash.com/photo-1765362125435-cdbb40bb9da7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ym95cyUyMGNsb3Roc3xlbnwwfHwwfHx8MA%3D%3D"
+                    data-name="Festive Pathani Suit" data-price="1399/-" data-para="Celebrate every occasion in style with this festive Pathani suit designed for a royal and traditional look. Crafted with comfortable fabric and a relaxed fit, it offers both elegance and ease. Perfect for festivals, family functions, or special gatherings, this outfit adds a bold and cultural charm to your personality."  alt="" onclick="shows(this)">
+                <h2>Festive Pathani Suit</h2>
+                <h2>Price : 1399/-</h2>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                <button onclick="addtocart(this)">Add to Cart</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+    <!-- BLOG -->
+
+
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <div class="footerText">
+            <h2>Trends</h2>
+            <p>Service</p>
+            <p>Customer</p>
+        </div>
+
+        <div class="footerText">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Service</p>
+            <p>Customer</p>
+            <p>Satisfaction</p>
+        </div>
+
+        <div class="footerText">
+            <h2>Contact</h2>
+            <p>123456789</p>
+            <p>Customer</p>
+            <p>Coming up</p>
+            <p>New Arrival</p>
+        </div>
+
+        <div class="footerText">
+            <h2>trending</h2>
+            <p>service</p>
+            <p>Customer</p>
+            <p>shop</p>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+
+</html>

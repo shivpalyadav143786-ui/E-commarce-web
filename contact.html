@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li> <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                  <a href="#" onclick="loadPage('index.html')">Home</a>
+                    <a href="#" onclick="loadPage('shop.html')">Shop</a>
+                    <a href="#" onclick="loadPage('about.html')">About</a>
+                    <a href="#" onclick="loadPage('blog.html')">blog</a>
+                    <a href="#" onclick="loadPage('contact.html')">Contact</a>
+
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <!-- MAIN PAGE -->
+
+<div id="appContent">
+    <!-- CONTACT -->
+    <div class="contact">
+    <div class="contactus">
+        <h1>#Let's Connect</h1>
+        <p>Have questions about our products or need help with your order? We're here to assist you with everything related to our fashion collections.</p>
+    </div>
+
+    <div class="contactme">
+        <div class="contactText">
+            <h1>Visit our office or contact us today</h1>
+            <p>Address : Mumbai, Maharashtra, India</p>
+            <p>Email : support@trendwear.com</p>
+            <p>Phone : +91 98765 43210</p>
+        </div>
+
+        <img src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWFwJTIwbG9vayUyMGxpa2UlMjBnb29nbGUlMjBtYXB8ZW58MHx8MHx8fDA%3D" alt="Google Map">
+    </div>
+</div>
+        <form class="form">
+            <h1>connect with us fill form</h1>
+            <input id="name" type="text" placeholder="Enter the name" required><br>
+            <p id="nameError">Lorem ipsum dolor sit amet. </p>
+            <input id="address" type="text" placeholder="Enter the address" required><br>
+            <p id="addressError">Lorem ipsum dolor sit amet.</p>
+            <input id="number" type="number" placeholder="Enter the number" required><br>
+            <p id="numberError">Lorem ipsum dolor sit amet.</p>
+            <input id="email" type="email" placeholder="Enter the email" required><br>
+            <p id="emailError">Lorem ipsum dolor sit amet.</p>
+            <button>Submit</button>
+            <p id="loginError">Lorem, ipsum dolor. </p>
+        </form>
+
+    </div>
+
+</div>
+    <!-- cart -->
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <div class="footerText">
+            <h2>Trends</h2>
+            <p>Service</p>
+            <p>Customer</p>
+        </div>
+
+        <div class="footerText">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Service</p>
+            <p>Customer</p>
+            <p>Satisfaction</p>
+        </div>
+
+        <div class="footerText">
+            <h2>Contact</h2>
+            <p>123456789</p>
+            <p>Customer</p>
+            <p>Coming up</p>
+            <p>New Arrival</p>
+        </div>
+
+        <div class="footerText">
+            <h2>trending</h2>
+            <p>service</p>
+            <p>Customer</p>
+            <p>shop</p>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li>
+                    <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                    <a href="#" onclick="loadPage('index.html')">Home</a>
+                    <a href="#" onclick="loadPage('shop.html')">Shop</a>
+                    <a href="#" onclick="loadPage('about.html')">About</a>
+                    <a href="#" onclick="loadPage('blog.html')">blog</a>
+                    <a href="#" onclick="loadPage('contact.html')">Contact</a>
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="appContent">
+        <!-- MAIN PAGE -->
+        <div class="main">
+            <div class="mainText">
+                <h2>Trends</h2>
+                <h1 class="top">Super Value Deals</h1>
+                <h1>on all product</h1>
+                <p>Hurry! Limited Stock + Limited Time.</p>
+            </div>
+            <img src="https://www.shutterstock.com/image-photo/surprised-modern-man-posing-his-260nw-1028171302.jpg"
+                alt="">
+        </div>
+        <!-- TREND 1 -->
+        <div class="trend" id="boys">
+            <div class="card">
+                <div class="crd">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWVucyUyMGZhc2hpb258ZW58MHx8MHx8fDA%3D"
+                        data-name="Trending Cloths For Mens'" data-price="1999/-"
+                        data-para="Upgrade your style with this trendy men's outfit designed for modern  fashion lovers. Crafted with premium fabric, it offers comfort, durability, and a perfect fit for every occasion. Whether casual outings or special events, this stylish clothing piece enhances your personality and keeps you looking confident and fashionable all day long."
+                        alt="" onclick="shows(this)">
+                    <h2> Trending Cloths For Mens'</h2>
+                    <h2>Price : 1999/-</h2>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                    <button onclick="addtocart(this)">Add to Cart</button>
+
+                </div>
+
+                <div class="crd">
+                    <img src="https://media.istockphoto.com/id/1175412224/photo/woman-buying-clothes-at-department-store-stock-photo.webp?a=1&b=1&s=612x612&w=0&k=20&c=F5SBcYUtlG4K8IEhGQ8op7CJxFcUS0NNABDjgRF70y8="
+                        data-name="Trending Cloths For Women" data-price="1599/-"
+                        data-para="Enhance your wardrobe with this stylish women's outfit designed for modern fashion lovers. Made from high-quality fabric, it ensures comfort, durability, and a perfect fit. Ideal for casual outings, parties, or daily wear, this trendy clothing adds elegance, boosts confidence, and keeps you looking fashionable all day long."
+                        alt="" onclick="shows(this)">
+                    <h2>Trending Cloths For Women</h2>
+                    <h2>Price : 1599/-</h2>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                    <button onclick="addtocart(this)">Add to Cart</button>
+                </div>
+
+                <div class="crd">
+                    <img src="https://images.unsplash.com/flagged/photo-1567347966279-ef38e4a9ec17?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGJveSUyMGZhc2hpb24lMjBpbiUyMDMtNCUyMHdlYXJpbmd8ZW58MHx8MHx8fDA%3D"
+                        data-name="Trending Cloths For Boy's" data-price="2559/-"
+                        data-para="Upgrade your kid's style with this trendy boys' outfit designed for comfort and fashion. Made from soft and breathable fabric, it ensures all-day comfort and durability. Perfect for casual wear, outings, or special occasions, this stylish clothing enhances confidence and keeps your child looking smart, active, and fashionable every day."
+                        alt="" onclick="shows(this)">
+                    <h2> Trending Cloths For Boy's</h2>
+                    <h2>Price : 2559/-</h2>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                    <button onclick="addtocart(this)">Add to Cart</button>
+                </div>
+
+                <div class="crd">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Z2lybCUyMGZhc2hpb258ZW58MHx8MHx8fDA%3D"
+                        data-name="Trending Cloths For Girl's" data-price="1500/-"
+                        data-para="Give your wardrobe a fresh and stylish upgrade with this trendy girls' outfit. Designed with modern fashion in mind, it offers a perfect blend of comfort and elegance. The soft fabric feels gentle on the skin, making it ideal for daily wear, outings, and special occasions while keeping you confident and fashionable."
+                        alt="" onclick="shows(this)">
+                    <h2>Trending Cloths For Girl's</h2>
+                    <h2>Price : 1500/-</h2>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-sharp-duotone fa-solid fa-star-half"></i>
+                    <button onclick="addtocart(this)">Add to Cart</button>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- TREND 2 -->
+
+        <!-- trend 3-->
+
+        <!-- BLOG -->
+
+
+
+
+        <!-- NEWSLETTER -->
+
+        <!--about-->
+
+        <!-- cart -->
+
+    </div>
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <div class="footerText">
+            <h2>Trends</h2>
+            <p>Service</p>
+            <p>Customer</p>
+        </div>
+
+        <div class="footerText">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Service</p>
+            <p>Customer</p>
+            <p>Satisfaction</p>
+        </div>
+
+        <div class="footerText">
+            <h2>Contact</h2>
+            <p>123456789</p>
+            <p>Customer</p>
+            <p>Coming up</p>
+            <p>New Arrival</p>
+        </div>
+
+        <div class="footerText">
+            <h2>trending</h2>
+            <p>service</p>
+            <p>Customer</p>
+            <p>shop</p>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+
+</html>

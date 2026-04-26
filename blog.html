@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li> <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                   <a href="#" onclick="loadPage('index.html')">Home</a>
+                    <a href="#" onclick="loadPage('shop.html')">Shop</a>
+                    <a href="#" onclick="loadPage('about.html')">About</a>
+                    <a href="#" onclick="loadPage('blog.html')">blog</a>
+                    <a href="#" onclick="loadPage('contact.html')">Contact</a>
+
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <!-- MAIN PAGE -->
+<div id="appContent">
+    <!-- TREND 1 -->
+
+    <!-- BLOG -->
+
+    <div class="trend" id="blog">
+        <div class="head">
+            <h1>Trends <span>Gents' wear</span></h1>
+        </div>
+
+
+        <div class="card">
+
+            <div class="blog">
+                <img src="https://media.istockphoto.com/id/1629194697/photo/fashion-designer-at-work.webp?a=1&b=1&s=612x612&w=0&k=20&c=uw9Zyy6c2AaJEDf0-FkcBuE2btllb2RsOubJWVwmnw4=" alt="">
+                <div class="blogtext">
+                    <h2>Men’s <span>Fashion Hub</span></h2>
+                    <p>Classic looks designed for the modern man</p>
+                    <a href="https://influencermarketinghub.com">Read More</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- blog2 -->
+        <div class="trend">
+            <div class="head">
+                <h1>Trends <span>Ladies' wear</span></h1>
+            </div>
+
+            <div class="card">
+
+                <div class="blog">
+                    <img src="https://media.istockphoto.com/id/1279930099/photo/indian-woman-measuring-dress-size-on-mannequin.webp?a=1&b=1&s=612x612&w=0&k=20&c=D9PAaAOYFMxxBiZ3j5EdBpaTqMnaoGor4A9bMxRDr-M=" alt="">
+                    <div class="blogtext">
+                        <h2>Timeless Women’s Fashion</h2>
+                        <p>Discover timeless fashion crafted for every style</p>
+                        <a href="https://influencermarketinghub.com">Read More</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- NEWSLETTER -->
+
+    <!--about-->
+
+
+    <!-- CONTACT -->
+
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <div class="footerText">
+            <h2>Trends</h2>
+            <p>Service</p>
+            <p>Customer</p>
+        </div>
+
+        <div class="footerText">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Service</p>
+            <p>Customer</p>
+            <p>Satisfaction</p>
+        </div>
+
+        <div class="footerText">
+            <h2>Contact</h2>
+            <p>123456789</p>
+            <p>Customer</p>
+            <p>Coming up</p>
+            <p>New Arrival</p>
+        </div>
+
+        <div class="footerText">
+            <h2>trending</h2>
+            <p>service</p>
+            <p>Customer</p>
+            <p>shop</p>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+
+</html>

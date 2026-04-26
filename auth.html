@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login / Register</title>
+<link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+<div class="authBox">
+
+    <h1 id="formTitle">Login</h1>
+
+    <!-- LOGIN -->
+    <div id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Enter Email"><br>
+        <input type="password" id="loginPassword" placeholder="Enter Password"><br>
+        <button onclick="loginUser()">Login</button>
+        <p onclick="showRegister()">New user? Register</p>
+        <p id="loginMsg"></p>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="registerForm" style="display:none;">
+        <input type="text" id="regName" placeholder="Enter Name"><br>
+        <input type="email" id="regEmail" placeholder="Enter Email"><br>
+        <input type="password" id="regPassword" placeholder="Enter Password"><br>
+        <button onclick="registerUser()">Register</button>
+        <p onclick="showLogin()">Already user? Login</p>
+        <p id="regMsg"></p>
+    </div>
+
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

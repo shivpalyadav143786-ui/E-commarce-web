@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li> <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                     <a href="#" onclick="loadPage('index.html')">Home</a>
+                    <a href="#" onclick="loadPage('shop.html')">Shop</a>
+                    <a href="#" onclick="loadPage('about.html')">About</a>
+                    <a href="#" onclick="loadPage('blog.html')">blog</a>
+                    <a href="#" onclick="loadPage('contact.html')">Contact</a>
+
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <!-- MAIN PAGE -->
+<div id="appContent">
+    <!--about-->
+    <div class="about">
+    <div class="aboutus">
+        <h1>#Know Us</h1>
+        <p>We bring you the latest fashion trends in clothing for men and women, combining style, comfort, and affordability.</p>
+    </div>
+
+    <div class="me">
+        <img src="https://images.openai.com/static-rsc-4/tc-W4lK_Y4aTxP5hRrQuziW0tgUKvcfv2FmZOtj5osVCpyZr_ARqmZvG6DdDLmAabHe11lHBkrKTwLt6fYFefAFnTZ0bg5TlupVQWpa0CdYXIVuyMBylZRINReMco5ENqY986lk7geJIaBcIDp86KXz3rejcV5GWGAP_YCPIp3Y8Vk_9fcyRIK1ZXvcioaYk?purpose=fullsize" alt="">
+            
+        <div class="aboutText">
+            <h1>Who We Are</h1>
+            <p>We are a dedicated fashion brand focused on delivering high-quality clothing that matches modern trends. Our collection includes stylish casual wear, premium outfits, and everyday essentials designed to fit your lifestyle. We continuously update our catalog to bring you fresh designs inspired by global fashion trends. With a strong focus on quality, comfort, and customer satisfaction, we aim to make your shopping experience simple, reliable, and enjoyable.</p>
+        </div>
+    </div>
+</div>
+</div>
+    <!-- CONTACT -->
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <div class="footerText">
+            <h2>Trends</h2>
+            <p>Service</p>
+            <p>Customer</p>
+        </div>
+
+        <div class="footerText">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Service</p>
+            <p>Customer</p>
+            <p>Satisfaction</p>
+        </div>
+
+        <div class="footerText">
+            <h2>Contact</h2>
+            <p>123456789</p>
+            <p>Customer</p>
+            <p>Coming up</p>
+            <p>New Arrival</p>
+        </div>
+
+        <div class="footerText">
+            <h2>trending</h2>
+            <p>service</p>
+            <p>Customer</p>
+            <p>shop</p>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+
+</html>

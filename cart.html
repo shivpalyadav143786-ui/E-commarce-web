@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR SAME -->
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+            <ul>
+                <li> <!-- <a href="auth.html" id="loginLink"> -->Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- 🔥 CART STACK -->
+    <div class="cart">
+        <div class="cartStack" id="cartStack"></div>
+
+        <div class="cartControls">
+            <button onclick="prevCard()">⬅</button>
+            <button onclick="nextCard()">➡</button>
+        </div>
+
+        <div style="position:absolute; bottom:16%; left:17%; z-index: 100; height: 10px; width: 50px;">
+            <button class="backBtn" onclick="goBack()">⬅ Back</button>
+        </div>
+    </div>
+    <script src="cart.js"></script>
+</body>
+
+</html>

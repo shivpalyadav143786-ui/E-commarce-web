@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- NAVBAR UPDATE (sirf ye part change hua hai) -->
+        <nav>
+            <div class="logo">
+                <h1>Trends</h1>
+            </div>
+
+            <button onclick="darkMode()">🌙</button>
+
+            <ul>
+                <li> <a href="auth.html" id="loginLink">Login</a>
+                    <button onclick="logout()" id="logoutBtn">Logout</button>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+
+                    <i onclick="openCartUI()" class="fa-solid fa-cart-shopping" id="cartIcon" data-count="0">
+                    </i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <!-- MAIN PAGE -->
+
+    <!-- cart -->
+    <div class="cart">
+        <img id="newImg" class="singleView" src="" alt="">
+        <div class="cartText singleView">
+            <h1 id="pname"></h1>
+            <h2 id="pprice"></h2>
+            <p id="ppara"></p>
+
+            <div class="btn">
+                <button onclick="paySingle()">Buy Now 💳</button>
+                <button onclick="singleaddtocart()">Add to Cart</button>
+                <button onclick="goback()" id="back">Back</button>
+            </div>
+
+            <div id="paymentModal" class="paymentModal">
+
+                <div class="paymentBox">
+                    <h2> Payment 💳</h2>
+
+                    <input id="card" type="text" placeholder="Card Number"><br>
+                    <p id="p1">Invalid Card Number ❌ (Enter 16 digits)</p>
+
+                    <input id="expiry" type="text" placeholder="Expiry"><br>
+                    <p id="p2">Invalid Expiry ❌ (Format MM/YY)</p>
+
+                    <input id="cvv" type="text" placeholder="CVV"><br>
+                    <p id="p3">Invalid CVV ❌ (Enter 3 digits)</p>
+
+                    <button type="button" onclick="confirmPayment()">PayNow</button>
+                    <button type="button" onclick="closePayment()">Cancel</button>
+                </div>
+            </div>
+
+        </div>
+        <!-- new Cart Stack -->
+
+
+        <!-- FOOTER -->
+
+        <script src="script2.js"></script>
+</body>
+
+</html>
